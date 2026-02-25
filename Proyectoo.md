@@ -1,3 +1,0 @@
-#Proyecto
-
-Definición del proyecto
