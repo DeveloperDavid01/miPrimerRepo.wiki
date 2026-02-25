@@ -1,3 +1,3 @@
 #Arquitectura 
 
-Aqui 
+En este apartado pueden ver la arquitectura del proyecto.
